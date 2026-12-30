@@ -6,7 +6,7 @@ void selection_sort(int arr[], size_t tam_arr) {
         return;
     }
 
-    // posicao atual que vai receber o menor da rodadas
+    // controla a posicao que vai receber o menor da rodada
     for (size_t j = 0; j < tam_arr - 1; j++) {
         // responsavel por guarda o indice do menor valor da rodada
         size_t menor = j;
@@ -32,7 +32,7 @@ int main() {
     int arr[5] = {42, 17, 89, 5, 63};
     size_t tam_arr = sizeof arr / sizeof arr[0];
 
-    printf("Antes do Selection Sort:\n");
+    printf("Antes do selection sort:\n");
     for (size_t i = 0; i < tam_arr; i++) {
         printf("%d ", arr[i]);
     }
@@ -40,7 +40,7 @@ int main() {
     
     selection_sort(arr, tam_arr);
 
-    printf("Depois do Selection Sort:\n");
+    printf("Depois do selection sort:\n");
     for (size_t i = 0; i < tam_arr; i++) {
         printf("%d ", arr[i]);
     }
